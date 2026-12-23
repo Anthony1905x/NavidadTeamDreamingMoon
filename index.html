@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101b2b">
+  <meta name="description" content="Un pequeño regalo navideño para Team Dreaming Moon.">
+  <title>Una Navidad bajo la misma luna | Dreaming Moon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="ambient-glow glow-one"></div>
+  <div class="ambient-glow glow-two"></div>
+  <div class="snow-layer" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Dreaming Moon, inicio">
+      <span class="brand-moon">☾</span>
+      <span> DREAMING MOON <small>Mobile Legends team</small></span>
+    </a>
+    
+    <div class="music-controls">
+      <button class="music-toggle" id="musicToggle" type="button">
+        <span class="music-icon">♫</span>
+        <span id="musicLabel">Activar música</span>
+      </button>
+
+      <div class="volume-control">
+        <span>♪</span>
+        <input
+          type="range"
+          id="volumeSlider"
+          min="0"
+          max="100"
+          value="30"
+          aria-label="Volumen de música"
+        >
+        <span id="volumeValue">30%</span>
+      </div>
+    </div>
+
+    <audio id="backgroundMusic" loop preload="none">
+      <source src="assets/music/christmas-song.mp3" type="audio/mpeg">
+      Tu navegador no admite audio HTML5.
+    </audio>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> UNA CELEBRACIÓN PARA NUESTRA COMUNIDAD <span></span></p>
+        <div class="moon-mark" aria-hidden="true"><span>☾</span><i>✦</i><b>·</b></div>
+        <h1>Una Navidad<br><em>bajo la misma luna</em></h1>
+        <p class="team-name">ׄ ७ ꯭🌙 Ꭲᥱᥲm Ꭰrᥱᥲmιᥒg Ꮇ᥆᥆ᥒ ᵎᵎ ࿁ . 𖧧</p>
+        <p class="hero-text">Entre partidas, risas, dramas de rank y momentos que se quedan con nosotros… llegó otra Navidad para compartir.</p>
+        <a class="primary-button" href="#carta">Descubrir el regalo <span>↓</span></a>
+        <p class="tiny-note">Hecho con cariño (y una cantidad cuestionable de bullying).</p>
+      </div>
+      <div class="hero-art" aria-label="Ilustración decorativa de luna y regalos">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="big-moon">☾</div>
+        <span class="star star-a">✦</span><span class="star star-b">✧</span><span class="star star-c">✦</span>
+        <div class="gift gift-back"><span></span></div>
+        <div class="gift gift-front"><span></span><i></i></div>
+        <div class="pine pine-left">✳</div><div class="pine pine-right">✳</div>
+        <div class="art-caption">A little moonlight, a little Christmas magic.</div>
+      </div>
+      <div class="scroll-cue">DESLIZA PARA CONTINUAR <span>⌄</span></div>
+    </section>
+
+    <section class="letter-section section-shell" id="carta">
+      <div class="section-heading">
+        <p class="eyebrow">01 · UNAS PALABRAS DEL ADMIN</p>
+        <h2>Antes de abrir los regalos…</h2>
+        <p>Hay algo que Phoveus quiere decirles. Y, por una vez, intentará no insultar a nadie.</p>
+      </div>
+      <button class="envelope" id="letterButton" type="button" aria-expanded="false" aria-controls="letterContent">
+        <span class="envelope-flap"></span><span class="envelope-seal">☾</span>
+        <span class="envelope-label">Una carta para Dreaming Moon</span>
+        <span class="envelope-hint">Pulsa para abrir</span>
+      </button>
+      <article class="letter-card" id="letterContent" hidden>
+        <div class="letter-top">PARA TODA LA FAMILIA DREAMING MOON <span>✦</span></div>
+        <div class="letter-body">
+          <p>Y es así como llegamos a una Navidad más. Espero todos disfruten de esta Navidad junto a sus seres queridos y junto a las personas del team.</p>
+          <p>Durante todo el año hemos pasado por buenos y malos momentos, pero mírense aquí estamos celebrando ya Navidad una vez más.</p>
+          <p>Quiero que sepan que aunque les haga bullying y siempre los molesto y así, pero recuerden que aquí tendrán a alguien que siempre estará orgulloso de cada logro suyo así lo consideren algo pequeño.</p>
+          <p>En esta oportunidad no hay regalos para darles, o tal vez si? Quién sabe la verdad, eso lo descubrirán ustedes. Y sin más que decir, disfruten de esta Navidad, Phoveus fuera.</p>
+          <p class="postscript">PD: Marcel me ayudó a hacerlo más tranquilo el mensaje, si por mi fuera los insultaría y todo.</p>
+          <p class="signature">— Phoveus <span>☾</span></p>
+        </div>
+      </article>
+    </section>
+
+    <section class="proverbs-section section-shell" id="phoverbius">
+      <div class="section-heading">
+        <p class="eyebrow">02 · CINCO PEQUEÑAS REFLEXIONES</p>
+        <h2>Phoverbius <em>de Navidad</em></h2>
+        <p>Palabras para leer sin prisa. Elige una estrella para descubrir su mensaje.</p>
+      </div>
+      <div class="proverb-grid" id="proverbGrid">
+        <button class="proverb-card" type="button" data-proverb="0"><span class="card-number">01</span><span class="card-symbol">✧</span><span class="card-title">Lo que nos une</span><span class="card-action">Descubrir reflexión ↗</span></button>
+        <button class="proverb-card" type="button" data-proverb="1"><span class="card-number">02</span><span class="card-symbol">☾</span><span class="card-title">Los momentos</span><span class="card-action">Descubrir reflexión ↗</span></button>
+        <button class="proverb-card" type="button" data-proverb="2"><span class="card-number">03</span><span class="card-symbol">✦</span><span class="card-title">Nuevos comienzos</span><span class="card-action">Descubrir reflexión ↗</span></button>
+        <button class="proverb-card" type="button" data-proverb="3"><span class="card-number">04</span><span class="card-symbol">❄</span><span class="card-title">Quienes llegan</span><span class="card-action">Descubrir reflexión ↗</span></button>
+        <button class="proverb-card" type="button" data-proverb="4"><span class="card-number">05</span><span class="card-symbol">♔</span><span class="card-title">Agradecer</span><span class="card-action">Descubrir reflexión ↗</span></button>
+      </div>
+      <div class="proverb-reveal" id="proverbReveal" aria-live="polite">
+        <span class="reveal-kicker">UN PHOVERBIUS PARA TI</span>
+        <p id="proverbText">Las mejores historias no siempre se escriben ganando; algunas nacen de quedarse, reírse de una derrota y volver a entrar juntos a la siguiente partida.</p>
+        <span class="reveal-signature">— Phoverbius</span>
+      </div>
+    </section>
+
+    <section class="gifts-section section-shell" id="regalos">
+      <div class="section-heading">
+        <p class="eyebrow">03 · ¿DIJIMOS QUE NO HABÍA REGALOS?</p>
+        <h2>Seis sorpresas <em>bajo el árbol</em></h2>
+        <p>Elige cualquier regalo. Todos pueden abrirlos y descubrir las seis sorpresas.</p>
+      </div>
+      <div class="gift-grid" id="giftGrid">
+        <button class="gift-card" type="button" data-gift="0" aria-label="Abrir regalo uno"><span class="gift-emoji">🎁</span><span>Un deseo</span><small>Para esta Navidad</small></button>
+        <button class="gift-card" type="button" data-gift="1" aria-label="Abrir regalo dos"><span class="gift-emoji">🧧</span><span>La ranked</span><small>Un mensaje urgente</small></button>
+        <button class="gift-card" type="button" data-gift="2" aria-label="Abrir regalo tres"><span class="gift-emoji">⭐</span><span>Una estrella</span><small>Palabras especiales</small></button>
+        <button class="gift-card" type="button" data-gift="3" aria-label="Abrir regalo cuatro"><span class="gift-emoji">❄️</span><span>Un recuerdo</span><small>Para guardar</small></button>
+        <button class="gift-card" type="button" data-gift="4" aria-label="Abrir regalo cinco"><span class="gift-emoji">🦌</span><span>El administrador</span><small>Con cariño… creo</small></button>
+        <button class="gift-card" type="button" data-gift="5" aria-label="Abrir regalo seis"><span class="gift-emoji">🌙</span><span>La última sorpresa</span><small>Un mensaje para todos</small></button>
+      </div>
+      <p class="gift-progress" id="giftProgress">Has descubierto 0 de 6 regalos.</p>
+    </section>
+
+    <section class="closing-section section-shell" id="final">
+      <div class="closing-moon">☾</div>
+      <p class="eyebrow">UNA MISMA LUNA, MUCHAS HISTORIAS</p>
+      <h2>Que nunca nos falten<br><em>motivos para volver.</em></h2>
+      <p>Felices fiestas, Dreaming Moon. Que la vida les regale momentos bonitos, que nunca les falten motivos para sonreír y que, cuando llegue el momento… nos encontremos en la próxima partida.</p>
+      <div class="closing-sign">Con cariño, <strong>Phoveus y Marcel</strong> ✦</div>
+      <a class="back-top" href="#inicio">Volver al comienzo ↑</a>
+    </section>
+  </main>
+
+  <footer>ׄ ७ ꯭🌙 DREAMING MOON · NAVIDAD 2026 <span>Hecho para compartir, recordar y reír.</span></footer>
+
+  <div class="modal" id="giftModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-content">
+      <button class="modal-close" type="button" data-close-modal aria-label="Cerrar">×</button>
+      <div class="modal-sparkle">✦</div>
+      <p class="eyebrow">UN REGALO PARA DREAMING MOON</p>
+      <h2 id="modalTitle">Una sorpresa</h2>
+      <p id="modalMessage"></p>
+      <button class="primary-button modal-ok" type="button" data-close-modal>Guardar en el corazón ☾</button>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
